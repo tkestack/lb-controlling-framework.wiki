@@ -1,4 +1,4 @@
-The following table contains a priority-ordered list of works the team plans to work on (as of May 2020)
+The following table contains a priority-ordered list of works the team plans to work on (as of May 2020)  
 P0 items are considered most important.
 
 |item|priority|status|
